@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nova_primary">#1A9FD9</color>
+    <color name="nova_secondary">#00CAFF</color>
+    <color name="mic_idle">#1A9FD9</color>
+    <color name="mic_listening">#E5484D</color>
+    <color name="ic_launcher_background">#0F1B2B</color>
+    <color name="bubble_user">#1A9FD9</color>
+    <color name="bubble_user_text">#FFFFFF</color>
+    <color name="bubble_bot">#ECEFF3</color>
+    <color name="bubble_bot_text">#1B1F24</color>
+    <color name="input_bg">#F1F3F5</color>
+</resources>

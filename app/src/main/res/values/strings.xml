@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova</string>
+    <string name="subtitle">Your voice assistant</string>
+    <string name="welcome">Hi! I\'m %1$s, your voice assistant. Tap the mic and talk, or turn on Hands-free and say \"Hey %1$s\". Say \"help\" to hear what I can do.</string>
+    <string name="hint_type">Type a command…</string>
+    <string name="hands_free">Hands-free</string>
+    <string name="listening">Listening…</string>
+    <string name="thinking">Thinking…</string>
+    <string name="tap_to_talk">Tap the mic to talk</string>
+    <string name="waiting_wake">Say \"Hey %1$s\"…</string>
+    <string name="didnt_catch">I didn\'t catch that. Tap the mic to try again.</string>
+    <string name="no_recognizer">Speech recognition isn\'t available on this phone. Install or enable the Google app, then try again.</string>
+    <string name="send">Send</string>
+    <string name="speak">Speak</string>
+</resources>

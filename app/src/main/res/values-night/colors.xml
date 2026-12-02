@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bubble_bot">#2A2F36</color>
+    <color name="bubble_bot_text">#ECEFF3</color>
+    <color name="input_bg">#23272D</color>
+</resources>
