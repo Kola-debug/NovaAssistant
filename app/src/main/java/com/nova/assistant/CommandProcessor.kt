@@ -435,7 +435,7 @@ class CommandProcessor(private val ctx: Context, private val store: Store) {
         if (!Regex("""(shopping|grocery) list""").containsMatchIn(t)) return null
         val key = "shopping"
         Regex("""^(?:add|put)\s+(.+?)\s+(?:to|on)\s+(?:my |the )?(?:shopping|grocery) list$""").find(t)?.let {
-            val items = it.groupValues[1].split(Regex(""",\s*|\s+and\s+")).map { s -> s.trim() }.filter { s -> s.isNotEmpty() }
+            val items = it.groupValues[1].split(Regex(",\\s*|\\s+and\\s+")).map { s -> s.trim() }.filter { s -> s.isNotEmpty() }
             val list = store.getList(key)
             items.forEach { item -> if (list.none { x -> x.equals(item, true) }) list.add(item) }
             store.putList(key, list)
